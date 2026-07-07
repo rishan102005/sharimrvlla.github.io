@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/29744662/README.md)
-# Shari Mae Maravilla — Graphic Design Portfolio
+# Mara Quinn — Graphic Design Portfolio
 
 An editorial, magazine-style portfolio site. Plain HTML/CSS/JS — no build
 step, so it works as-is on GitHub Pages.
